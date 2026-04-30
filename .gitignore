@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model checkpoints (large)
+*.pt
+*.pth
+*.pkl
+*.h5
+*.ckpt
+
+# Generated outputs (regenerate by running the notebook)
+outputs/
+*.gif
+*.png
+*.mp4
+
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
